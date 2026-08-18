@@ -1,0 +1,6 @@
+{
+  "name": "Root & Basket",
+  "description": "Modern healthy grocery shopping e-commerce platform featuring farm-fresh produce, herbs, fruits, and organic pantry essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
